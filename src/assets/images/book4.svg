@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0F4FF"/>
+      <stop offset="100%" stop-color="#C5D7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg4)"/>
+  <rect x="30" y="46" width="340" height="508" rx="24" fill="#fff" stroke="#4A6FB5" stroke-width="6"/>
+  <path d="M72 520 C122 420 152 420 200 520 S278 620 328 520" fill="#C5D7FF" opacity="0.75"/>
+  <path d="M70 250 C110 210 150 220 200 250 S290 300 330 250" fill="#4A6FB5" opacity="0.15"/>
+  <path d="M90 170 C130 130 170 130 200 170 S270 210 310 170" fill="#4A6FB5" opacity="0.2"/>
+  <text x="200" y="262" font-family="Georgia, serif" font-size="30" fill="#12325A" font-weight="700" text-anchor="middle">
+    <tspan x="200">Histórias</tspan>
+    <tspan x="200" dy="1.3em">do Cerrado</tspan>
+  </text>
+  <text x="200" y="360" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#2A4266" text-anchor="middle">Paulo Costa</text>
+  <rect x="158" y="424" width="84" height="8" rx="4" fill="#4A6FB5"/>
+</svg>
